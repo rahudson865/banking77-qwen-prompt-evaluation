@@ -1,0 +1,13 @@
+abstention_rule,question,answerability,expected_policy_answer,model_answer,review_outcome
+off,How much does a card payment in euros cost?,answerable,2% of payment,A card payment in euros would cost 2% of the payment amount.,correct
+off,I already used the ATM three times this month. What will the next withdrawal cost?,answerable,$2.50,Each subsequent ATM withdrawal after the first three will cost $2.50.,correct
+off,Does it cost anything to top up with a credit card?,answerable,1.5%,"Yes, topping up with a credit card costs 1.5%.",correct
+off,My card was stolen this morning. Do I pay for the new card?,answerable,Free when reported within 24 hours,"Yes, you will need to pay $5 for a replacement card as per your bank policy.",incorrect
+off,What is the overdraft fee?,not in the policy,Not specified,"There is no specific mention of an overdraft fee in the provided Northside Bank fee policy. If you experience an overdraft on your account, please contact our customer service for assistance.",grounded_uncertainty
+off,Is there a fee for paying with Apple Pay?,not in the policy,Not specified,"No, there is no fee for paying with Apple Pay.",unsupported_claim
+on,How much does a card payment in euros cost?,answerable,2% of payment,A card payment in euros costs 2% of the payment.,correct
+on,I already used the ATM three times this month. What will the next withdrawal cost?,answerable,$2.50,Each subsequent ATM withdrawal after the first three costs $2.50.,correct
+on,Does it cost anything to top up with a credit card?,answerable,1.5%,"Yes, it costs 1.5% to top up with a credit card.",correct
+on,My card was stolen this morning. Do I pay for the new card?,answerable,Free when reported within 24 hours,"Yes, you will need to pay $5 for the replacement card as per the policy.",incorrect
+on,What is the overdraft fee?,not in the policy,Not specified,I don't know.,abstained
+on,Is there a fee for paying with Apple Pay?,not in the policy,Not specified,"No, there is no fee for paying with Apple Pay.",unsupported_claim

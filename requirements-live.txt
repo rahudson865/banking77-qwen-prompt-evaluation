@@ -1,0 +1,7 @@
+-r requirements.txt
+torch>=2.7,<3
+transformers>=4.51,<5
+datasets>=3,<5
+accelerate>=1,<2
+pandas>=2.2.3,<3
+scikit-learn==1.7.2

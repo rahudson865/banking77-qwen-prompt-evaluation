@@ -1,0 +1,4 @@
+method,correct,total,accuracy_rounded,first_message_prompt_tokens
+Full prompt,29,30,0.967,127
+Reduced prompt,26,30,0.867,
+Few-shot prompt,28,30,0.933,276

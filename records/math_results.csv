@@ -1,0 +1,3 @@
+method,correct,total,reply_tokens
+zero-shot chain of thought,2,5,1313
+few-shot chain of thought,1,5,1369

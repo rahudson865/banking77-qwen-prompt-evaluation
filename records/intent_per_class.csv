@@ -1,0 +1,16 @@
+method,category,precision,recall,f1,support
+full prompt,card_problem,0.86,1.00,0.92,6
+full prompt,transfer,1.00,1.00,1.00,6
+full prompt,top_up,1.00,1.00,1.00,6
+full prompt,pin_and_identity,1.00,0.83,0.91,6
+full prompt,fees,1.00,1.00,1.00,6
+reduced prompt,card_problem,0.75,1.00,0.86,6
+reduced prompt,transfer,0.75,1.00,0.86,6
+reduced prompt,top_up,1.00,0.67,0.80,6
+reduced prompt,pin_and_identity,1.00,0.83,0.91,6
+reduced prompt,fees,1.00,0.83,0.91,6
+few-shot,card_problem,0.86,1.00,0.92,6
+few-shot,transfer,0.86,1.00,0.92,6
+few-shot,top_up,1.00,1.00,1.00,6
+few-shot,pin_and_identity,1.00,0.83,0.91,6
+few-shot,fees,1.00,0.83,0.91,6

@@ -1,0 +1,5 @@
+check,passed,total
+parses,10,10
+parses after cleanup,10,10
+expected keys,10,10
+allowed values,10,10

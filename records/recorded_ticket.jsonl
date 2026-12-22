@@ -1,0 +1,1 @@
+{"id": "recorded_ticket_1", "expected_category": "card_problem", "response": "{\n    \"category\": \"pin_and_identity\",\n    \"urgency\": \"high\",\n    \"summary\": \"Card lost and need assistance to replace it\"\n}"}
